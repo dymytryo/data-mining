@@ -1,0 +1,9 @@
+metric,value,notes
+carlson_sep_dec_2003_forecast_no_hurricane,12.3496,estimated Carlson sales from September through December 2003 without the hurricane
+carlson_full_year_2003_forecast,31.9996,estimated Carlson full-year 2003 sales without the hurricane
+county_sep_dec_2003_actual,351.0,actual countywide department store sales from September through December 2003
+county_sep_dec_2003_forecast_no_hurricane,266.4754,estimated countywide sales from September through December 2003 without the hurricane
+county_full_year_2003_actual,802.8,actual countywide department store sales for full-year 2003
+county_full_year_2003_forecast_no_hurricane,718.2754,estimated countywide sales for full-year 2003 without the hurricane
+estimated_storm_related_county_uplift_pct,10.53,county actual exceeded no-hurricane forecast
+estimated_carlson_lost_sales_adjustment,1.3003,forecasted Carlson September-December sales multiplied by estimated county uplift

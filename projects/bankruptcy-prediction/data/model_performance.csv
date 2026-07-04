@@ -1,0 +1,7 @@
+scenario,variables_used,logistic_regression_accuracy_pct,discriminant_analysis_accuracy_pct,k_nearest_neighbors_accuracy_pct,portfolio_interpretation
+all_24_ratios,24,77.36,81.13,77.36,discriminant analysis had the strongest initial validation accuracy
+top_3_ratios_only,3,79.25,79.25,79.25,top correlated ratios alone did not outperform broader feature sets
+reduced_18_ratio_model,18,83.02,83.02,84.91,feature reduction improved validation accuracy and KNN performed best in this run
+reduced_15_ratio_model,15,84.91,77.36,81.13,additional reduction helped logistic regression but hurt discriminant analysis
+reduced_12_ratio_model,12,81.13,79.25,83.02,more aggressive reduction started to level off
+reduced_14_ratio_model,14,79.25,79.25,84.91,KNN remained strong after additional feature reduction

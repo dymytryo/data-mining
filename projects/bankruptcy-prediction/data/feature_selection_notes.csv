@@ -1,0 +1,5 @@
+feature_set,ratios,observation
+top_correlation_signals,"R9; R17; R23","exploratory correlation and boxplot review identified these as the strongest individual signals"
+bottom_initial_candidates,"R8; R10; R12","weak or negative preliminary signal; useful candidates for removal experiments"
+reduced_18_ratio_model,"R1; R3; R4; R5; R6; R7; R9; R13; R14; R15; R16; R17; R18; R20; R21; R22; R23; R24","reduced-variable experiment reached 84.91 percent validation accuracy with K-nearest neighbors"
+interpretation,"liquidity; profitability; operating cash flow; debt coverage","bankruptcy prediction was most useful when financial ratios were interpreted with domain context rather than treated as a pure black box"

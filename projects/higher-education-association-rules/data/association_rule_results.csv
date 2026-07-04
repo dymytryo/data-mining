@@ -1,0 +1,9 @@
+rule_id,antecedent_support,consequent_support,support,confidence_pct,lift_ratio,antecedent,consequent
+Rule 1,12,11,10,83.33,1.970,A,3+ Homework Hours per week
+Rule 2,11,12,10,90.91,1.970,3+ Homework Hours per week,A
+Rule 3,6,12,5,83.33,1.806,Campus Resident,A
+Rule 4,6,11,5,83.33,1.970,Campus Resident,3+ Homework Hours per week
+Rule 5,6,10,5,83.33,2.167,Campus Resident,A; 3+ Homework Hours per week
+Rule 6,10,6,5,50.00,2.167,A; 3+ Homework Hours per week,Campus Resident
+Rule 7,5,11,5,100.00,2.364,A; Campus Resident,3+ Homework Hours per week
+Rule 8,5,12,5,100.00,2.167,3+ Homework Hours per week; Campus Resident,A

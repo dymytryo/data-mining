@@ -1,0 +1,25 @@
+ratio_code,definition,portfolio_note
+R1,CASH/CURDEBT,cash liquidity relative to current debt
+R2,CASH/SALES,cash relative to sales
+R3,CASH/ASSETS,cash relative to assets
+R4,CASH/DEBTS,cash relative to total debt
+R5,CFFO/SALES,cash flow from operations relative to sales
+R6,CFFO/ASSETS,cash flow from operations relative to assets
+R7,CFFO/DEBTS,cash flow from operations relative to debt
+R8,COGS/INV,cost of goods sold relative to inventory
+R9,CURASS/CURDEBT,current assets relative to current debt
+R10,CURASS/SALES,current assets relative to sales
+R11,CURRASS/ASSETS,current assets relative to assets
+R12,CURDEBT/DEBTS,current debt relative to total debt
+R13,INC/SALES,income relative to sales
+R14,INC/ASSETS,income relative to assets
+R15,INC/DEBTS,income relative to debt
+R16,UBCDEP/SALES,earnings-related ratio relative to sales
+R17,INCDEP/ASSETS,income plus depreciation relative to assets
+R18,INCDEP/DEBTS,income plus depreciation relative to debt
+R19,SALES/REC,sales relative to receivables
+R20,SALES/ASSETS,sales relative to assets
+R21,ASSETS/DEBTS,assets relative to debt
+R22,WCFO/SALES,working capital from operations relative to sales
+R23,WCFO/ASSETS,working capital from operations relative to assets
+R24,WCFO/DEBTS,working capital from operations relative to debt
